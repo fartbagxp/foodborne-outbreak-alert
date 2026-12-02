@@ -342,7 +342,7 @@
         "SD",
         "WI"
       ],
-      "scraped_at": "2026-11-30T23:42:45.914140+00:00",
+      "scraped_at": "2026-12-02T08:15:55.439697+00:00",
       "case_count": 701,
       "hospitalizations": 38,
       "deaths": 0,
@@ -430,7 +430,7 @@
         "WI",
         "WV"
       ],
-      "scraped_at": "2026-11-30T23:42:14.860870+00:00",
+      "scraped_at": "2026-12-02T08:15:27.617404+00:00",
       "case_count": 551,
       "hospitalizations": 155,
       "deaths": 0,
@@ -619,7 +619,7 @@
         "WV",
         "WY"
       ],
-      "scraped_at": "2026-11-30T23:42:22.961929+00:00",
+      "scraped_at": "2026-12-02T08:15:34.824190+00:00",
       "case_count": 407,
       "hospitalizations": 158,
       "deaths": 6,
@@ -741,7 +741,7 @@
         "SC",
         "WI"
       ],
-      "scraped_at": "2026-11-30T23:42:48.702773+00:00",
+      "scraped_at": "2026-12-02T08:15:58.027454+00:00",
       "case_count": 241,
       "hospitalizations": 6,
       "deaths": 0,
@@ -1919,7 +1919,7 @@
         "WI",
         "WY"
       ],
-      "scraped_at": "2026-11-30T23:42:26.093862+00:00",
+      "scraped_at": "2026-12-02T08:15:37.380107+00:00",
       "case_count": 80,
       "hospitalizations": 18,
       "deaths": 1,
@@ -2830,7 +2830,7 @@
         "TX",
         "WI"
       ],
-      "scraped_at": "2026-11-30T23:42:17.646534+00:00",
+      "scraped_at": "2026-12-02T08:15:29.976086+00:00",
       "case_count": 36,
       "hospitalizations": 4,
       "deaths": 0,
@@ -3372,7 +3372,7 @@
       ],
       "state_count": 13,
       "consumer_advice": "Recalled oysters are past their shelf life. If you froze oyster meat, check to see if it's part of the recall and do not eat it.Throw it away or return it.Wash items and surfacesthat may have touched the recalled oysters using hot soapy water or a dishwasher.",
-      "scraped_at": "2026-11-30T23:42:11.962114+00:00",
+      "scraped_at": "2026-12-02T08:15:24.918638+00:00",
       "sources": [
         "CDC"
       ]
@@ -3560,7 +3560,7 @@
         "UT",
         "WA"
       ],
-      "scraped_at": "2026-11-30T23:42:31.499348+00:00",
+      "scraped_at": "2026-12-02T08:15:42.391277+00:00",
       "case_count": 26,
       "hospitalizations": 4,
       "deaths": 0,
@@ -4246,7 +4246,7 @@
         "MN",
         "ND"
       ],
-      "scraped_at": "2026-11-30T23:42:42.937484+00:00",
+      "scraped_at": "2026-12-02T08:15:52.795856+00:00",
       "case_count": 18,
       "hospitalizations": 13,
       "deaths": 0,
@@ -4703,7 +4703,7 @@
         "VA",
         "WA"
       ],
-      "scraped_at": "2026-11-30T23:42:34.149140+00:00",
+      "scraped_at": "2026-12-02T08:15:44.908564+00:00",
       "case_count": 14,
       "hospitalizations": 3,
       "deaths": 0,
@@ -5282,7 +5282,7 @@
         "OR",
         "WA"
       ],
-      "scraped_at": "2026-11-30T23:42:37.454164+00:00",
+      "scraped_at": "2026-12-02T08:15:47.457444+00:00",
       "case_count": 10,
       "hospitalizations": 4,
       "deaths": 0,
@@ -5887,7 +5887,7 @@
         "NY",
         "TX"
       ],
-      "scraped_at": "2026-11-30T23:42:51.376834+00:00",
+      "scraped_at": "2026-12-02T08:16:00.587701+00:00",
       "case_count": 6,
       "hospitalizations": 1,
       "deaths": 0,
@@ -6277,7 +6277,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:42:20.221379+00:00",
+      "scraped_at": "2026-12-02T08:15:32.430552+00:00",
       "sources": [
         "CDC"
       ]
@@ -6290,7 +6290,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:42:28.726487+00:00",
+      "scraped_at": "2026-12-02T08:15:39.911792+00:00",
       "sources": [
         "CDC"
       ]
@@ -6303,7 +6303,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:42:40.131032+00:00",
+      "scraped_at": "2026-12-02T08:15:50.034618+00:00",
       "sources": [
         "CDC"
       ]
@@ -6316,7 +6316,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:42:53.851716+00:00",
+      "scraped_at": "2026-12-02T08:16:03.513296+00:00",
       "sources": [
         "CDC"
       ]
@@ -6329,7 +6329,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:42:56.480834+00:00",
+      "scraped_at": "2026-12-02T08:16:06.123344+00:00",
       "sources": [
         "CDC"
       ]
@@ -6342,7 +6342,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:42:59.462904+00:00",
+      "scraped_at": "2026-12-02T08:16:08.777974+00:00",
       "sources": [
         "CDC"
       ]
@@ -6355,7 +6355,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:43:02.207812+00:00",
+      "scraped_at": "2026-12-02T08:16:11.428404+00:00",
       "sources": [
         "CDC"
       ]
@@ -6383,7 +6383,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:43:04.905153+00:00",
+      "scraped_at": "2026-12-02T08:16:14.010688+00:00",
       "sources": [
         "CDC"
       ]
@@ -6396,7 +6396,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:43:07.610184+00:00",
+      "scraped_at": "2026-12-02T08:16:17.167471+00:00",
       "sources": [
         "CDC"
       ]
@@ -6409,7 +6409,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:43:10.950383+00:00",
+      "scraped_at": "2026-12-02T08:16:19.933570+00:00",
       "sources": [
         "CDC"
       ]
@@ -6422,7 +6422,7 @@
       "pathogen": "vibrio",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:43:14.290848+00:00",
+      "scraped_at": "2026-12-02T08:16:22.528100+00:00",
       "sources": [
         "CDC"
       ]
@@ -6435,7 +6435,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-11-30T23:43:17.247715+00:00",
+      "scraped_at": "2026-12-02T08:16:25.079734+00:00",
       "sources": [
         "CDC"
       ]
@@ -7023,11 +7023,11 @@
         "CA"
       ],
       "state_count": 3,
-      "scraped_at": "2026-11-30T23:41:57.220620+00:00",
+      "scraped_at": "2026-12-02T08:15:10.254695+00:00",
       "sources": [
         "FDA"
       ]
     }
   ],
-  "generated_at": "2026-11-30T23:43:18.475658+00:00"
+  "generated_at": "2026-12-02T08:16:26.416214+00:00"
 }

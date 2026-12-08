@@ -17,9 +17,9 @@ A real-time foodborne outbreak monitoring system that aggregates and analyzes ou
 | ------------------------- | ------ |
 | **Total Outbreaks**       | 242    |
 | **Active Investigations** | 1      |
-| **Total Cases**           | 33,957 |
+| **Total Cases**           | 33,966 |
 | **Deaths**                | 179    |
-| **Hospitalizations**      | 5,786  |
+| **Hospitalizations**      | 5,790  |
 | **States Affected**       | 52     |
 
 ## By Source

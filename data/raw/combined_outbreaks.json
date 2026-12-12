@@ -342,7 +342,7 @@
         "SD",
         "WI"
       ],
-      "scraped_at": "2026-12-11T03:52:14.078702+00:00",
+      "scraped_at": "2026-12-12T03:45:22.910831+00:00",
       "case_count": 701,
       "hospitalizations": 38,
       "deaths": 0,
@@ -430,7 +430,7 @@
         "WI",
         "WV"
       ],
-      "scraped_at": "2026-12-11T03:51:46.236838+00:00",
+      "scraped_at": "2026-12-12T03:44:52.131265+00:00",
       "case_count": 551,
       "hospitalizations": 155,
       "deaths": 0,
@@ -619,7 +619,7 @@
         "WV",
         "WY"
       ],
-      "scraped_at": "2026-12-11T03:51:53.656553+00:00",
+      "scraped_at": "2026-12-12T03:45:00.265799+00:00",
       "case_count": 407,
       "hospitalizations": 158,
       "deaths": 6,
@@ -741,7 +741,7 @@
         "SC",
         "WI"
       ],
-      "scraped_at": "2026-12-11T03:52:16.724082+00:00",
+      "scraped_at": "2026-12-12T03:45:25.747106+00:00",
       "case_count": 241,
       "hospitalizations": 6,
       "deaths": 0,
@@ -1919,7 +1919,7 @@
         "WI",
         "WY"
       ],
-      "scraped_at": "2026-12-11T03:51:56.309104+00:00",
+      "scraped_at": "2026-12-12T03:45:03.417503+00:00",
       "case_count": 80,
       "hospitalizations": 18,
       "deaths": 1,
@@ -2823,7 +2823,7 @@
       ],
       "state_count": 16,
       "consumer_advice": "Recalled oysters are past their shelf life. If you froze oyster meat, check to see if it's part of the recall and do not eat it.Throw it away or return it.Wash items and surfacesthat may have touched the recalled oysters using hot soapy water or a dishwasher.",
-      "scraped_at": "2026-12-11T03:51:43.405145+00:00",
+      "scraped_at": "2026-12-12T03:44:48.868943+00:00",
       "sources": [
         "CDC"
       ]
@@ -2851,7 +2851,7 @@
         "TX",
         "WI"
       ],
-      "scraped_at": "2026-12-11T03:51:48.633540+00:00",
+      "scraped_at": "2026-12-12T03:44:54.758544+00:00",
       "case_count": 36,
       "hospitalizations": 4,
       "deaths": 0,
@@ -3560,7 +3560,7 @@
         "UT",
         "WA"
       ],
-      "scraped_at": "2026-12-11T03:52:01.260540+00:00",
+      "scraped_at": "2026-12-12T03:45:08.706860+00:00",
       "case_count": 26,
       "hospitalizations": 4,
       "deaths": 0,
@@ -4246,7 +4246,7 @@
         "MN",
         "ND"
       ],
-      "scraped_at": "2026-12-11T03:52:11.588852+00:00",
+      "scraped_at": "2026-12-12T03:45:20.136463+00:00",
       "case_count": 18,
       "hospitalizations": 13,
       "deaths": 0,
@@ -4703,7 +4703,7 @@
         "VA",
         "WA"
       ],
-      "scraped_at": "2026-12-11T03:52:03.850641+00:00",
+      "scraped_at": "2026-12-12T03:45:11.158508+00:00",
       "case_count": 14,
       "hospitalizations": 3,
       "deaths": 0,
@@ -5282,7 +5282,7 @@
         "OR",
         "WA"
       ],
-      "scraped_at": "2026-12-11T03:52:06.477600+00:00",
+      "scraped_at": "2026-12-12T03:45:14.392235+00:00",
       "case_count": 10,
       "hospitalizations": 4,
       "deaths": 0,
@@ -5878,20 +5878,20 @@
     {
       "id": "cdc_salmonella_concord-05-19",
       "source": "CDC",
-      "title": "Tahini",
-      "url": "https://www.cdc.gov/salmonella/concord-05-19/index.html",
+      "title": "Outbreak ofSalmonellaInfections Linked to Karawan brand Tahini",
+      "url": "https://archive.cdc.gov/www_cdc_gov/salmonella/concord-05-19/index.html",
       "pathogen": "salmonella",
       "status": "closed",
+      "case_count": 6,
+      "deaths": 0,
+      "hospitalizations": 1,
       "states_affected": [
         "MA",
         "NY",
         "TX"
       ],
-      "scraped_at": "2026-12-11T03:52:19.383826+00:00",
-      "case_count": 6,
-      "hospitalizations": 1,
-      "deaths": 0,
       "state_count": 3,
+      "scraped_at": "2026-12-12T03:45:29.889222+00:00",
       "consumer_advice": "The tahini of concern may be labelled as either “Karawan Tahini,” “El-Karawan Tahini,” or “Soco Tahini.” Consumers should avoid eating this tahini. This tahini was sold in bulk to retailers and restaurants and was also available to consumers at retail locations and online. It may have also been used in other food products sold to consumers. Consumers should be aware that this product has a shelf life of two years and should check their homes for tahini with either label. Consumers with this tahini in their home should not eat it and should discard it. Consumers with concerns about tahini consumed outside the home should ask their restaurant or retailer if the product they have purchased contains this tahini. Retailers and restaurants should throw the recalled product out and sanitize any surfaces that may have come in contact with this tahini.\nTahini is made from sesame seeds and can be served on its own or used as an ingredient in Mediterranean and Middle Eastern style dishes, such as hummus, falafel, and baba ganoush.",
       "sources": [
         "CDC",
@@ -5901,8 +5901,8 @@
         {
           "source": "CDC",
           "id": "cdc_salmonella_concord-05-19",
-          "title": "Tahini",
-          "url": "https://www.cdc.gov/salmonella/concord-05-19/index.html"
+          "title": "Outbreak ofSalmonellaInfections Linked to Karawan brand Tahini",
+          "url": "https://archive.cdc.gov/www_cdc_gov/salmonella/concord-05-19/index.html"
         },
         {
           "source": "FDA",
@@ -5911,7 +5911,7 @@
           "url": "https://web.archive.org/web/20201031122313/https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-salmonella-concord-tahini-may-2019"
         }
       ],
-      "match_confidence": "probable"
+      "match_confidence": "strong"
     },
     {
       "id": "cdc_salmonella_braenderup-08-14",
@@ -6277,7 +6277,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:51:51.012400+00:00",
+      "scraped_at": "2026-12-12T03:44:57.536613+00:00",
       "sources": [
         "CDC"
       ]
@@ -6290,7 +6290,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:51:58.760800+00:00",
+      "scraped_at": "2026-12-12T03:45:06.057956+00:00",
       "sources": [
         "CDC"
       ]
@@ -6303,7 +6303,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:09.041046+00:00",
+      "scraped_at": "2026-12-12T03:45:17.174098+00:00",
       "sources": [
         "CDC"
       ]
@@ -6316,7 +6316,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:22.040133+00:00",
+      "scraped_at": "2026-12-12T03:45:32.757081+00:00",
       "sources": [
         "CDC"
       ]
@@ -6329,7 +6329,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:24.750297+00:00",
+      "scraped_at": "2026-12-12T03:45:35.775136+00:00",
       "sources": [
         "CDC"
       ]
@@ -6342,7 +6342,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:27.417236+00:00",
+      "scraped_at": "2026-12-12T03:45:38.506283+00:00",
       "sources": [
         "CDC"
       ]
@@ -6355,7 +6355,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:29.990409+00:00",
+      "scraped_at": "2026-12-12T03:45:41.477844+00:00",
       "sources": [
         "CDC"
       ]
@@ -6383,7 +6383,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:32.579881+00:00",
+      "scraped_at": "2026-12-12T03:45:44.141404+00:00",
       "sources": [
         "CDC"
       ]
@@ -6396,7 +6396,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:35.719731+00:00",
+      "scraped_at": "2026-12-12T03:45:47.332797+00:00",
       "sources": [
         "CDC"
       ]
@@ -6409,7 +6409,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:38.362565+00:00",
+      "scraped_at": "2026-12-12T03:45:50.315222+00:00",
       "sources": [
         "CDC"
       ]
@@ -6422,7 +6422,7 @@
       "pathogen": "vibrio",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:40.817323+00:00",
+      "scraped_at": "2026-12-12T03:45:53.032232+00:00",
       "sources": [
         "CDC"
       ]
@@ -6435,7 +6435,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-11T03:52:43.254718+00:00",
+      "scraped_at": "2026-12-12T03:45:55.705429+00:00",
       "sources": [
         "CDC"
       ]
@@ -7023,11 +7023,11 @@
         "CA"
       ],
       "state_count": 3,
-      "scraped_at": "2026-12-11T03:51:28.654794+00:00",
+      "scraped_at": "2026-12-12T03:44:33.413475+00:00",
       "sources": [
         "FDA"
       ]
     }
   ],
-  "generated_at": "2026-12-11T03:52:44.599402+00:00"
+  "generated_at": "2026-12-12T03:45:57.097892+00:00"
 }

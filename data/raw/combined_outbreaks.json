@@ -24,8 +24,8 @@
       "Salmonella": 1
     },
     "outbreaks_by_status": {
-      "closed": 230,
-      "unknown": 12
+      "closed": 229,
+      "unknown": 13
     },
     "unique_states_affected": 52,
     "states_list": [
@@ -341,7 +341,7 @@
         "SD",
         "WI"
       ],
-      "scraped_at": "2026-12-21T19:58:55.664146+00:00",
+      "scraped_at": "2026-12-22T17:42:35.334628+00:00",
       "case_count": 701,
       "hospitalizations": 38,
       "deaths": 0,
@@ -429,7 +429,7 @@
         "WI",
         "WV"
       ],
-      "scraped_at": "2026-12-21T19:58:26.604331+00:00",
+      "scraped_at": "2026-12-22T17:42:04.479143+00:00",
       "case_count": 551,
       "hospitalizations": 155,
       "deaths": 0,
@@ -618,7 +618,7 @@
         "WV",
         "WY"
       ],
-      "scraped_at": "2026-12-21T19:58:34.278468+00:00",
+      "scraped_at": "2026-12-22T17:42:12.679859+00:00",
       "case_count": 407,
       "hospitalizations": 158,
       "deaths": 6,
@@ -740,7 +740,7 @@
         "SC",
         "WI"
       ],
-      "scraped_at": "2026-12-21T19:58:58.464926+00:00",
+      "scraped_at": "2026-12-22T17:42:38.417755+00:00",
       "case_count": 241,
       "hospitalizations": 6,
       "deaths": 0,
@@ -1918,7 +1918,7 @@
         "WI",
         "WY"
       ],
-      "scraped_at": "2026-12-21T19:58:37.015005+00:00",
+      "scraped_at": "2026-12-22T17:42:15.814144+00:00",
       "case_count": 80,
       "hospitalizations": 18,
       "deaths": 1,
@@ -2851,7 +2851,7 @@
         "TX",
         "WI"
       ],
-      "scraped_at": "2026-12-21T19:58:29.138740+00:00",
+      "scraped_at": "2026-12-22T17:42:07.122395+00:00",
       "case_count": 36,
       "hospitalizations": 4,
       "deaths": 0,
@@ -3560,7 +3560,7 @@
         "UT",
         "WA"
       ],
-      "scraped_at": "2026-12-21T19:58:42.297080+00:00",
+      "scraped_at": "2026-12-22T17:42:21.246103+00:00",
       "case_count": 26,
       "hospitalizations": 4,
       "deaths": 0,
@@ -4246,7 +4246,7 @@
         "MN",
         "ND"
       ],
-      "scraped_at": "2026-12-21T19:58:53.006442+00:00",
+      "scraped_at": "2026-12-22T17:42:32.753197+00:00",
       "case_count": 18,
       "hospitalizations": 13,
       "deaths": 0,
@@ -4703,7 +4703,7 @@
         "VA",
         "WA"
       ],
-      "scraped_at": "2026-12-21T19:58:44.858886+00:00",
+      "scraped_at": "2026-12-22T17:42:23.893711+00:00",
       "case_count": 14,
       "hospitalizations": 3,
       "deaths": 0,
@@ -5282,7 +5282,7 @@
         "OR",
         "WA"
       ],
-      "scraped_at": "2026-12-21T19:58:47.685643+00:00",
+      "scraped_at": "2026-12-22T17:42:26.975087+00:00",
       "case_count": 10,
       "hospitalizations": 4,
       "deaths": 0,
@@ -6277,7 +6277,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:58:31.707375+00:00",
+      "scraped_at": "2026-12-22T17:42:09.874214+00:00",
       "sources": [
         "CDC"
       ]
@@ -6290,7 +6290,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:58:39.696121+00:00",
+      "scraped_at": "2026-12-22T17:42:18.456751+00:00",
       "sources": [
         "CDC"
       ]
@@ -6303,7 +6303,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:58:50.275454+00:00",
+      "scraped_at": "2026-12-22T17:42:29.790474+00:00",
       "sources": [
         "CDC"
       ]
@@ -6316,7 +6316,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:01.244906+00:00",
+      "scraped_at": "2026-12-22T17:42:41.461821+00:00",
       "sources": [
         "CDC"
       ]
@@ -6329,7 +6329,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:03.826330+00:00",
+      "scraped_at": "2026-12-22T17:42:44.215805+00:00",
       "sources": [
         "CDC"
       ]
@@ -6342,7 +6342,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:06.500725+00:00",
+      "scraped_at": "2026-12-22T17:42:47.045755+00:00",
       "sources": [
         "CDC"
       ]
@@ -6355,7 +6355,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:09.597171+00:00",
+      "scraped_at": "2026-12-22T17:42:50.011370+00:00",
       "sources": [
         "CDC"
       ]
@@ -6383,7 +6383,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:12.290479+00:00",
+      "scraped_at": "2026-12-22T17:42:53.072232+00:00",
       "sources": [
         "CDC"
       ]
@@ -6396,7 +6396,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:16.477847+00:00",
+      "scraped_at": "2026-12-22T17:42:56.530740+00:00",
       "sources": [
         "CDC"
       ]
@@ -6409,7 +6409,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:19.025301+00:00",
+      "scraped_at": "2026-12-22T17:42:59.538189+00:00",
       "sources": [
         "CDC"
       ]
@@ -6422,7 +6422,7 @@
       "pathogen": "vibrio",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:21.766260+00:00",
+      "scraped_at": "2026-12-22T17:43:02.431174+00:00",
       "sources": [
         "CDC"
       ]
@@ -6435,7 +6435,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-21T19:59:24.502818+00:00",
+      "scraped_at": "2026-12-22T17:43:05.326570+00:00",
       "sources": [
         "CDC"
       ]
@@ -7018,16 +7018,13 @@
       "source": "FDA",
       "title": "B. cepaciaComplex - Cleansing Foam",
       "url": "https://web.archive.org/web/20190912084459/https://www.fda.gov/food/outbreaks-foodborne-illness/outbreak-investigation-b-cepacia-complex-linked-medline-remedy-essentials-no-rinse-cleansing-foam",
-      "status": "closed",
-      "states_affected": [
-        "CA"
-      ],
-      "state_count": 3,
-      "scraped_at": "2026-12-21T19:58:10.951919+00:00",
+      "status": "unknown",
+      "states_affected": [],
+      "scraped_at": "2026-12-22T17:41:46.784109+00:00",
       "sources": [
         "FDA"
       ]
     }
   ],
-  "generated_at": "2026-12-21T19:59:26.149753+00:00"
+  "generated_at": "2026-12-22T17:43:07.090324+00:00"
 }

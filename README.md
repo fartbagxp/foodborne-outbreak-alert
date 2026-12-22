@@ -34,8 +34,8 @@ A real-time foodborne outbreak monitoring system that aggregates and analyzes ou
 
 | Status  | Count |
 | ------- | ----- |
-| Closed  | 230   |
-| Unknown | 12    |
+| Closed  | 229   |
+| Unknown | 13    |
 
 ## By Pathogen (Top 10)
 

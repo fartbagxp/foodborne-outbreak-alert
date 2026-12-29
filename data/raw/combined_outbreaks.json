@@ -341,7 +341,7 @@
         "SD",
         "WI"
       ],
-      "scraped_at": "2026-12-28T21:10:42.478848+00:00",
+      "scraped_at": "2026-12-29T18:18:55.763656+00:00",
       "case_count": 701,
       "hospitalizations": 38,
       "deaths": 0,
@@ -429,7 +429,7 @@
         "WI",
         "WV"
       ],
-      "scraped_at": "2026-12-28T21:10:10.584026+00:00",
+      "scraped_at": "2026-12-29T18:18:26.653608+00:00",
       "case_count": 551,
       "hospitalizations": 155,
       "deaths": 0,
@@ -618,7 +618,7 @@
         "WV",
         "WY"
       ],
-      "scraped_at": "2026-12-28T21:10:18.902706+00:00",
+      "scraped_at": "2026-12-29T18:18:34.462246+00:00",
       "case_count": 407,
       "hospitalizations": 158,
       "deaths": 6,
@@ -740,7 +740,7 @@
         "SC",
         "WI"
       ],
-      "scraped_at": "2026-12-28T21:10:45.816582+00:00",
+      "scraped_at": "2026-12-29T18:18:58.479952+00:00",
       "case_count": 241,
       "hospitalizations": 6,
       "deaths": 0,
@@ -1918,7 +1918,7 @@
         "WI",
         "WY"
       ],
-      "scraped_at": "2026-12-28T21:10:22.048627+00:00",
+      "scraped_at": "2026-12-29T18:18:37.106267+00:00",
       "case_count": 80,
       "hospitalizations": 18,
       "deaths": 1,
@@ -2851,7 +2851,7 @@
         "TX",
         "WI"
       ],
-      "scraped_at": "2026-12-28T21:10:13.330565+00:00",
+      "scraped_at": "2026-12-29T18:18:29.203078+00:00",
       "case_count": 36,
       "hospitalizations": 4,
       "deaths": 0,
@@ -3560,7 +3560,7 @@
         "UT",
         "WA"
       ],
-      "scraped_at": "2026-12-28T21:10:27.831991+00:00",
+      "scraped_at": "2026-12-29T18:18:42.338766+00:00",
       "case_count": 26,
       "hospitalizations": 4,
       "deaths": 0,
@@ -4246,7 +4246,7 @@
         "MN",
         "ND"
       ],
-      "scraped_at": "2026-12-28T21:10:39.698985+00:00",
+      "scraped_at": "2026-12-29T18:18:53.155119+00:00",
       "case_count": 18,
       "hospitalizations": 13,
       "deaths": 0,
@@ -4703,7 +4703,7 @@
         "VA",
         "WA"
       ],
-      "scraped_at": "2026-12-28T21:10:30.479846+00:00",
+      "scraped_at": "2026-12-29T18:18:45.002388+00:00",
       "case_count": 14,
       "hospitalizations": 3,
       "deaths": 0,
@@ -5282,7 +5282,7 @@
         "OR",
         "WA"
       ],
-      "scraped_at": "2026-12-28T21:10:33.658596+00:00",
+      "scraped_at": "2026-12-29T18:18:47.758389+00:00",
       "case_count": 10,
       "hospitalizations": 4,
       "deaths": 0,
@@ -6277,7 +6277,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:10:16.199282+00:00",
+      "scraped_at": "2026-12-29T18:18:31.748881+00:00",
       "sources": [
         "CDC"
       ]
@@ -6290,7 +6290,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:10:24.980403+00:00",
+      "scraped_at": "2026-12-29T18:18:39.734313+00:00",
       "sources": [
         "CDC"
       ]
@@ -6303,7 +6303,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:10:36.742880+00:00",
+      "scraped_at": "2026-12-29T18:18:50.401174+00:00",
       "sources": [
         "CDC"
       ]
@@ -6316,7 +6316,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:10:48.771991+00:00",
+      "scraped_at": "2026-12-29T18:19:01.078222+00:00",
       "sources": [
         "CDC"
       ]
@@ -6329,7 +6329,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:10:51.567906+00:00",
+      "scraped_at": "2026-12-29T18:19:03.663360+00:00",
       "sources": [
         "CDC"
       ]
@@ -6342,7 +6342,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:10:54.396706+00:00",
+      "scraped_at": "2026-12-29T18:19:06.259632+00:00",
       "sources": [
         "CDC"
       ]
@@ -6355,7 +6355,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:10:57.602765+00:00",
+      "scraped_at": "2026-12-29T18:19:08.974666+00:00",
       "sources": [
         "CDC"
       ]
@@ -6383,7 +6383,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:11:00.354826+00:00",
+      "scraped_at": "2026-12-29T18:19:11.549347+00:00",
       "sources": [
         "CDC"
       ]
@@ -6396,7 +6396,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:11:04.059838+00:00",
+      "scraped_at": "2026-12-29T18:19:15.111982+00:00",
       "sources": [
         "CDC"
       ]
@@ -6409,7 +6409,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:11:06.936762+00:00",
+      "scraped_at": "2026-12-29T18:19:17.785025+00:00",
       "sources": [
         "CDC"
       ]
@@ -6422,7 +6422,7 @@
       "pathogen": "vibrio",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:11:10.092694+00:00",
+      "scraped_at": "2026-12-29T18:19:20.251944+00:00",
       "sources": [
         "CDC"
       ]
@@ -6435,7 +6435,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2026-12-28T21:11:13.151910+00:00",
+      "scraped_at": "2026-12-29T18:19:22.780892+00:00",
       "sources": [
         "CDC"
       ]
@@ -7023,11 +7023,11 @@
         "CA"
       ],
       "state_count": 3,
-      "scraped_at": "2026-12-28T21:09:54.338025+00:00",
+      "scraped_at": "2026-12-29T18:18:10.389255+00:00",
       "sources": [
         "FDA"
       ]
     }
   ],
-  "generated_at": "2026-12-28T21:11:14.983154+00:00"
+  "generated_at": "2026-12-29T18:19:24.129208+00:00"
 }

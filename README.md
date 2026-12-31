@@ -6,20 +6,20 @@ A real-time foodborne outbreak monitoring system that aggregates and analyzes ou
 
 **Current Coverage:**
 
-- 🏛️ FDA: 82 outbreak investigations (2006-2026)
+- 🏛️ FDA: 83 outbreak investigations (2006-2026)
 - 🔬 CDC: 236 total investigations (2006-2026)
-- 🚨 Active: 0 ongoing investigations
-- 📊 Total: 242 unique foodborne outbreaks (76 reported by both CDC and FDA, counted once)
+- 🚨 Active: 1 ongoing investigations
+- 📊 Total: 243 unique foodborne outbreaks (76 reported by both CDC and FDA, counted once)
 
 ## Current Statistics
 
 | Metric                    | Count  |
 | ------------------------- | ------ |
-| **Total Outbreaks**       | 242    |
-| **Active Investigations** | 0      |
-| **Total Cases**           | 33,968 |
+| **Total Outbreaks**       | 243    |
+| **Active Investigations** | 1      |
+| **Total Cases**           | 33,970 |
 | **Deaths**                | 179    |
-| **Hospitalizations**      | 5,790  |
+| **Hospitalizations**      | 5,792  |
 | **States Affected**       | 52     |
 
 ## By Source
@@ -27,7 +27,7 @@ A real-time foodborne outbreak monitoring system that aggregates and analyzes ou
 | Source                         | Outbreaks | Year Range |
 | ------------------------------ | --------- | ---------- |
 | CDC                            | 236       | 2006-2026  |
-| FDA                            | 82        | 2006-2026  |
+| FDA                            | 83        | 2006-2026  |
 | Reported by both (CDC and FDA) | 76        | 2006-2026  |
 
 ## By Status
@@ -36,6 +36,7 @@ A real-time foodborne outbreak monitoring system that aggregates and analyzes ou
 | ------- | ----- |
 | Closed  | 230   |
 | Unknown | 12    |
+| Ongoing | 1     |
 
 ## By Pathogen (Top 10)
 
@@ -43,7 +44,7 @@ A real-time foodborne outbreak monitoring system that aggregates and analyzes ou
 | ---------- | --------- |
 | Salmonella | 120       |
 | E. coli    | 56        |
-| Listeria   | 38        |
+| Listeria   | 39        |
 | Unknown    | 23        |
 | Vibrio     | 3         |
 | Botulism   | 2         |
@@ -52,7 +53,7 @@ A real-time foodborne outbreak monitoring system that aggregates and analyzes ou
 
 | Year | Outbreaks |
 | ---- | --------- |
-| 2026 | 13        |
+| 2026 | 14        |
 | 2025 | 11        |
 | 2024 | 9         |
 | 2023 | 9         |

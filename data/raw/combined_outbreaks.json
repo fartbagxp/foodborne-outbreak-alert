@@ -343,7 +343,7 @@
         "SD",
         "WI"
       ],
-      "scraped_at": "2027-01-01T18:33:01.458963+00:00",
+      "scraped_at": "2027-01-02T17:07:34.919181+00:00",
       "case_count": 701,
       "hospitalizations": 38,
       "deaths": 0,
@@ -431,7 +431,7 @@
         "WI",
         "WV"
       ],
-      "scraped_at": "2027-01-01T18:32:32.311802+00:00",
+      "scraped_at": "2027-01-02T17:07:04.352308+00:00",
       "case_count": 551,
       "hospitalizations": 155,
       "deaths": 0,
@@ -620,7 +620,7 @@
         "WV",
         "WY"
       ],
-      "scraped_at": "2027-01-01T18:32:40.046869+00:00",
+      "scraped_at": "2027-01-02T17:07:12.598781+00:00",
       "case_count": 407,
       "hospitalizations": 158,
       "deaths": 6,
@@ -742,7 +742,7 @@
         "SC",
         "WI"
       ],
-      "scraped_at": "2027-01-01T18:33:04.459774+00:00",
+      "scraped_at": "2027-01-02T17:07:37.660684+00:00",
       "case_count": 241,
       "hospitalizations": 6,
       "deaths": 0,
@@ -1920,7 +1920,7 @@
         "WI",
         "WY"
       ],
-      "scraped_at": "2027-01-01T18:32:42.785044+00:00",
+      "scraped_at": "2027-01-02T17:07:15.387759+00:00",
       "case_count": 80,
       "hospitalizations": 18,
       "deaths": 1,
@@ -2853,7 +2853,7 @@
         "TX",
         "WI"
       ],
-      "scraped_at": "2027-01-01T18:32:34.931424+00:00",
+      "scraped_at": "2027-01-02T17:07:06.986990+00:00",
       "case_count": 36,
       "hospitalizations": 4,
       "deaths": 0,
@@ -3562,7 +3562,7 @@
         "UT",
         "WA"
       ],
-      "scraped_at": "2027-01-01T18:32:48.029763+00:00",
+      "scraped_at": "2027-01-02T17:07:20.755090+00:00",
       "case_count": 26,
       "hospitalizations": 4,
       "deaths": 0,
@@ -4248,7 +4248,7 @@
         "MN",
         "ND"
       ],
-      "scraped_at": "2027-01-01T18:32:58.693840+00:00",
+      "scraped_at": "2027-01-02T17:07:32.158893+00:00",
       "case_count": 18,
       "hospitalizations": 13,
       "deaths": 0,
@@ -4705,7 +4705,7 @@
         "VA",
         "WA"
       ],
-      "scraped_at": "2027-01-01T18:32:50.609209+00:00",
+      "scraped_at": "2027-01-02T17:07:23.502699+00:00",
       "case_count": 14,
       "hospitalizations": 3,
       "deaths": 0,
@@ -5284,7 +5284,7 @@
         "OR",
         "WA"
       ],
-      "scraped_at": "2027-01-01T18:32:53.304153+00:00",
+      "scraped_at": "2027-01-02T17:07:26.497271+00:00",
       "case_count": 10,
       "hospitalizations": 4,
       "deaths": 0,
@@ -6289,7 +6289,7 @@
       "state_count": 2,
       "posted_date": "December 2026",
       "consumer_advice": "Do not eat, sell, or serverecalledPoint Reyes Farmstead Cheese Company-branded brie and quinta cheese. Consumers should also not eat or serve expired brie and quinta cheeses.Check your refrigerators and freezers for any recalled cheeses. Do not eat it and return it to the place of purchase or throw it away. If you froze cheese without the original packaging and can’t tell if it is part of the recall, throw it away.Consumers, restaurants, and retailers who purchased or received recalled cheese, including wholesale products, should carefully clean and sanitize any surfaces or containers that it touched. FollowFDA’s safe food handling and cleaning adviceto reduce the risk of cross-contamination.Listeriacan survive in refrigerated temperatures and can easily spread to other foods and surfaces.If you have symptoms of listeriosis you should contact your health care provider to report your symptoms and receive care.\nListeriais most likely to sickenpregnant women and newborns, adults aged 65 or older, and people with weakened immune systems. Other people can be infected withListeria, but they rarely become seriously ill.Pregnant women typically experience only fever, fatigue, and muscle aches. However,Listeriainfection during pregnancy can lead to miscarriage, stillbirth, premature delivery, or life-threatening infection of the newborn.Call your healthcare provider right away if you have symptoms of aListeriainfection.\n",
-      "scraped_at": "2027-01-01T18:31:35.064563+00:00",
+      "scraped_at": "2027-01-02T17:06:08.469055+00:00",
       "sources": [
         "FDA"
       ]
@@ -6302,7 +6302,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:32:37.533087+00:00",
+      "scraped_at": "2027-01-02T17:07:09.748151+00:00",
       "sources": [
         "CDC"
       ]
@@ -6315,7 +6315,7 @@
       "pathogen": "salmonella",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:32:45.509700+00:00",
+      "scraped_at": "2027-01-02T17:07:18.114521+00:00",
       "sources": [
         "CDC"
       ]
@@ -6328,7 +6328,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:32:55.970461+00:00",
+      "scraped_at": "2027-01-02T17:07:29.235722+00:00",
       "sources": [
         "CDC"
       ]
@@ -6341,7 +6341,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:06.942336+00:00",
+      "scraped_at": "2027-01-02T17:07:40.536863+00:00",
       "sources": [
         "CDC"
       ]
@@ -6354,7 +6354,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:09.581662+00:00",
+      "scraped_at": "2027-01-02T17:07:43.084396+00:00",
       "sources": [
         "CDC"
       ]
@@ -6367,7 +6367,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:12.213144+00:00",
+      "scraped_at": "2027-01-02T17:07:45.785873+00:00",
       "sources": [
         "CDC"
       ]
@@ -6380,7 +6380,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:15.096951+00:00",
+      "scraped_at": "2027-01-02T17:07:48.527502+00:00",
       "sources": [
         "CDC"
       ]
@@ -6408,7 +6408,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:17.642850+00:00",
+      "scraped_at": "2027-01-02T17:07:51.199776+00:00",
       "sources": [
         "CDC"
       ]
@@ -6421,7 +6421,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:20.564690+00:00",
+      "scraped_at": "2027-01-02T17:07:54.125529+00:00",
       "sources": [
         "CDC"
       ]
@@ -6434,7 +6434,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:23.221788+00:00",
+      "scraped_at": "2027-01-02T17:07:56.850661+00:00",
       "sources": [
         "CDC"
       ]
@@ -6447,7 +6447,7 @@
       "pathogen": "vibrio",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:26.128173+00:00",
+      "scraped_at": "2027-01-02T17:07:59.980130+00:00",
       "sources": [
         "CDC"
       ]
@@ -6460,7 +6460,7 @@
       "pathogen": "unknown",
       "status": "unknown",
       "states_affected": [],
-      "scraped_at": "2027-01-01T18:33:28.675721+00:00",
+      "scraped_at": "2027-01-02T17:08:02.842532+00:00",
       "sources": [
         "CDC"
       ]
@@ -7048,11 +7048,11 @@
         "CA"
       ],
       "state_count": 3,
-      "scraped_at": "2027-01-01T18:32:16.309737+00:00",
+      "scraped_at": "2027-01-02T17:06:48.553927+00:00",
       "sources": [
         "FDA"
       ]
     }
   ],
-  "generated_at": "2027-01-01T18:33:29.987738+00:00"
+  "generated_at": "2027-01-02T17:08:04.032762+00:00"
 }
